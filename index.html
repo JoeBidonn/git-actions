@@ -1,22 +1,28 @@
 <!doctype html>
-<html>
+<html lang="en">
 <head>
   <meta charset="utf-8">
-  <title>GitHub Robot Website</title>
+  <title>I Am Not a Robot Game</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-  <main>
-    <div class="robot">🤖</div>
-    <h1>GitHub Actions Robot</h1>
-    <p>I deploy this website every time you push code!</p>
+  <main class="game">
+    <section class="top">
+      <div class="badge">🤖 CAPTCHA QUEST</div>
+      <h1>I Am Not a Robot</h1>
+      <p>Pass the human tests. Each level gets a little harder.</p>
 
-    <section>
-      <h2>Mission</h2>
-      <p id="mission">Change this page, push it, and watch GitHub deploy it 🚀</p>
+      <div class="progress-wrap">
+        <div id="progress" class="progress"></div>
+      </div>
+
+      <p class="small">Level <strong id="levelNumber">1</strong> / <strong id="levelTotal">5</strong></p>
     </section>
 
-    <button id="btn">New mission</button>
+    <section id="levelArea" class="level"></section>
+
+    <section id="message" class="message"></section>
   </main>
 
   <script src="script.js"></script>
